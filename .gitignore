@@ -1,0 +1,39 @@
+# Data
+data/
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+lightning_logs/
+
+# Environment
+.env
+.venv/
+venv/
+
+# Claude
+.claude/
+CLAUDE.md
